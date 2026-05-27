@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог Cat Energy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/index.js" defer></script>
+</head>
+<header class="main-header">
+  <div class="main-header__wrapper">
+    <a class="main-header__logo" href="#">
+      <img class="main-header__logo-image" src="#" alt="Логотип Cat Energy">
+    </a>
+    <nav class="main-navigation">
+      <div class="main-navigation__wrapper">
+        <ul class="main-navigation__list">
+          <li class="main-navigation__item">
+            <a class="main-navigation__link" href="index.html">Главная</a>
+          </li>
+          <li class="main-navigation__item">
+            <a class="main-navigation__link main-navigation__link--current" href="catalog.html">Каталог продукции</a>
+          </li>
+          <li class="main-navigation__item">
+            <a class="main-navigation__link" href="form.html">Подбор программы</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<body>
+  <main>
+    <h1 class="visually-hidden">Подбор программы питания для вашего питомца</h1>
+    <section class="program-selection">
+      <div class="program-selection__wrapper">
+        <h2 class="program-selection__title">Подбор программы</h2>
+        <p class="program-selection__description">Заполните анкету, и мы подберем питание специально для вашего питомца</p>
+      </div>
+      <form class="program-form" action="https://echo.htmlacademy.ru/" method="post">
+        <fieldset class="program-form__section">
+          <legend class="program-form__legend">Данные о питомце</legend>
+          <div class="program-form__field-group">
+            <label class="program-form__label" for="pet-name">Имя *</label>
+            <input class="program-form__input" type="text" id="pet-name" name="pet-name" placeholder="Борис" required>
+          </div>
+          <div class="program-form__field-group">
+            <label class="program-form__label" for="pet-weight">Вес (кг) *</label>
+            <input class="program-form__input" type="number" id="pet-weight" name="pet-weight" step="0.1" placeholder="7" required>
+          </div>
+          <div class="program-form__field-group">
+            <label class="program-form__label" for="pet-age">Возраст (лет)</label>
+            <input class="program-form__input" type="number" id="pet-age" name="pet-age" step="1" placeholder="2">
+          </div>
+        </fieldset>
+        <fieldset class="program-form__section">
+          <legend class="program-form__legend">Выбор программы</legend>
+          <div class="program-form__radio-group">
+            <label class="program-form__radio-label">
+              <input class="program-form__radio" type="radio" name="program" value="slim" checked>Похудение
+            </label>
+            <label class="program-form__radio-label">
+              <input class="program-form__radio" type="radio" name="program" value="pro">Набор массы
+            </label>
+          </div>
+        </fieldset>
+        <fieldset class="program-form__section">
+          <legend class="program-form__legend">Контактные данные</legend>
+          <div class="program-form__field-group">
+            <label class="program-form__label" for="user-email">E-mail *</label>
+            <input class="program-form__input" type="email" id="user-email" name="user-email" placeholder="kuklachev@mail.ru" required>
+          </div>
+          <div class="program-form__field-group">
+            <label class="program-form__label" for="user-phone">Телефон *</label>
+            <input class="program-form__input" type="tel" id="user-phone" name="user-phone" placeholder="8 (800) 555-35-35" required>
+          </div>
+        </fieldset>
+        <fieldset class="program-form__section">
+          <legend class="program-form__legend">Комментарий</legend>
+          <div class="program-form__field-group">
+            <textarea class="program-form__textarea" id="comment" name="comment" rows="5" placeholder="Расскажите обо всех своих котах"></textarea>
+          </div>
+        </fieldset>
+        <fieldset class="program-form__section">
+          <legend class="program-form__legend">Дополнительно</legend>
+          <div class="program-form__checkbox-group">
+            <label class="program-form__checkbox-label">
+              <input class="program-form__checkbox" type="checkbox" name="sweetener" value="yes">Сахарозаменитель
+            </label>
+            <label class="program-form__checkbox-label">
+              <input class="program-form__checkbox" type="checkbox" name="water" value="yes">Питьевая вода
+            </label>
+            <label class="program-form__checkbox-label">
+              <input class="program-form__checkbox" type="checkbox" name="milk" value="yes">Молоко
+            </label>
+            <label class="program-form__checkbox-label">
+              <input class="program-form__checkbox" type="checkbox" name="vitamins" value="yes">Витамины
+            </label>
+          </div>
+        </fieldset>
+        <div class="program-form__actions">
+          <button class="program-form__submit-button button" type="submit">Отправить заявку</button>
+          <p class="program-form__note">* — обязательные поля</p>
+        </div>
+      </form>
+    </section>
+    <section class="contacts">
+      <div class="contacts__wrapper">
+        <h2 class="visually-hidden">Контакты</h2>
+        <div class="contacts__info">
+          <p class="contacts__description">ПРИГЛАШАЕМ К СОТРУДНИЧЕСТВУ ДИЛЕРОВ!</p>
+          <address class="contacts__address">
+            ул. Большая Конюшенная, д. 19/8<br>
+            Санкт-Петербург
+          </address>
+        </div>
+        <img class="contacts__icon" src="#" alt="Метка на карте">
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer__wrapper">
+        <img class="footer__icon" src="#" alt="Cat Energy">
+        <ul class="footer__social-list">
+          <li class="footer__social-item">
+            <a class="footer__social-link" href="#">
+              <img class="footer__social-icon" src="#" alt="ВКонтакте">
+            </a>
+          </li>
+          <li class="footer__social-item">
+            <a class="footer__social-link" href="#">
+              <img class="footer__social-icon" src="#" alt="YouTube">
+            </a>
+          </li>
+          <li class="footer__social-item">
+            <a class="footer__social-link" href="#">
+              <img class="footer__social-icon" src="#" alt="Telegram">
+            </a>
+          </li>
+        </ul>
+        <div class="footer__copyright">
+          <a class="footer__copyright-link" href="https://htmlacademy.ru">
+            <span class="footer__copyright-text">HTML Academy</span>
+            <img class="footer__copyright-icon" src="#" alt="Логотип HTML Academy">
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+</body>
+
+</html>
